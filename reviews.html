@@ -1,0 +1,187 @@
+<!doctype html>
+	<html lang="en">
+		<head>
+			<meta charset="utf-8">
+			<link rel="stylesheet" href="stylesheet.css">
+			<title>Reviews | Flash Stop Oil Change</title>
+			<meta name="description" content="Check out here to see what other people say about Flash Stop Oil Change in reviews!">
+		</head>
+		<body>
+			<header>
+				<div class="header-top">
+					<div class="title">
+						<h1>Flash Stop Oil Change</h1>
+					</div>
+					<a href= index.html>
+						<img src="images/logo.png" alt="Flash Stop Oil Change Logo/Home Page Link" width="100" height="100" aria-hidden="false">
+					</a>
+				</div>
+					<h2>Why choose Flash Stop? Just sit back, relax, and be ready to pull out in thirty minutes or less!</h2>		
+					<nav>
+						<ul>
+							<li><a href="index.html">Home</a></li>
+							<li><a href="about.html">About</a></li>
+							<li><a href="services.html">Services</a></li>
+							<li><a href="reviews.html" id="current">Reviews</a></li>
+							<li><a href="contact.html">Contact</a></li> 
+						</ul>
+					</nav>
+			</header>
+				<main>
+					<img src="images/thoughts.png" alt="Thought Bubble" width="200" height="200" aria-hidden="true">
+					<h3><i>Write Review Here</i></h3>
+					<form name="Reviews" onsubmit="return validateForm()" action="#" method="post" novalidate>
+						<fieldset>
+							<legend>Service Form Review</legend>
+							<span class="required">*</span>indicate a required field
+							<br>
+								<label for="Services">Type of Service:<span class="required">*</span></label><br>
+									<select name="Service" id="Services" required>
+										<option value="" disabled selected>Select a service</option>
+										<option value="Standard Oil Change">Standard Oil Change</option>
+										<option value="Deluxe Oil Change">Deluxe Oil Change </option>
+										<option value="Supreme Oil Change">Supreme Oil Change </option>
+										<option value="Other Services">Other Services </option>
+									</select>
+						<br>
+								<label for="serviceDate">Date of Service:<span class="required">*</span></label>
+									<input type="date" id="serviceDate" name="serviceDate" required>
+									<span class="error-message" id="dateError"></span>
+						<br>
+								<label for="serviceTime">Time of Service:<span class="required">*</span></label>
+									<input type="time" id="serviceTime" name="serviceTime" required>
+									<span class="error-message" id="timeError"></span>
+						<br>
+								<label for="yourName">Your Name:<span class="required">*</span></label>
+									<input type="text" id="yourName" name="yourName" required minlength="2" maxlength="20" pattern="[A-Za-z\s]+">
+									<span class="error-message" id="nameError"></span>
+						<br>
+								<label for="yourEmail">Your Email:<span class="required">*</span></label>
+									<input type="email" id="yourEmail" name="yourEmail" required minlength="2" maxlength="20">
+									<span class="error-message" id="emailError"></span>
+						<br>
+								<label for="yourPhone">Your Phone Number:<span class="required">*</span></label>
+									<input type="tel" id="yourPhone" name="yourPhone" required minlength="2" maxlength="10" pattern="\d+">
+									<span class="error-message" id="phoneError"></span>
+						<br>
+								<label for="yourVehicle">Vehicle Make and Model:<span class="required">*</span></label>
+									<input type="text" id="yourVehicle" name="yourVehicle" required minlength="2" maxlength="30">
+									<span class="error-message" id="vehicleError"></span>
+						<br>
+								<label for="mileage">Mileage On Arrival:<span class="required">*</span></label>
+									<input type="number" id="mileage" name="mileage" min="10" max="9999999" step="1">
+									<span class="error-message" id="mileageError"></span>
+						<br>
+								<label for="techName">Technician Name:<span class="required">*</span></label>
+									<input type="text" id="techName" name="techName" required minlength="2" maxlength="20" pattern="[A-Za-z\s]+">
+									<span class="error-message" id="techNameError"></span>
+						<br>
+								<label for="serviceRating">Rate Your Service:<span class="required">*</span></label>
+									<input type="number" id="serviceRating" name="serviceRating" min="1" max="10" step="1" required>
+									<span class="error-message" id="ratingError"></span>
+						<br>
+								<label for="reviews">Your Review:<span class="required">*</span></label><br>
+									<textarea id="reviews" name="reviews" rows="10" cols="90" required minlength="2" maxlength="500"></textarea>
+									<span class="error-message" id="reviewError"></span>
+						<br>
+								<input type="checkbox" id="coupon" required>
+								<label for="coupon">Would you like a coupon for use at your next visit?<span class="required">*</span></label>
+						<br>
+								<input type="submit" value="Submit">
+						</fieldset>
+					</form>
+					<section class="mock-review">
+						<h4>Recent Reviews</h4>
+							<div class="review-box">
+								<p>Name: John Doe</p>
+								<p>Service: Standard Oil Change.</p>
+								<p>Review:I experienced excellent service here. They were quick and professional. I didn't even need to leave my car. I will be returning here again!<!--This will need to be replaced with something that could show the most recent reviews left by others--></p>
+							</div>
+					</section>
+					<ul>
+						<li class="reviews"><a href="more_reviews.html">See More</a><!--This is a dead link for now. It was something I thought of after having already created the sitemap and will be expanded upon later.--></li>
+					</ul>
+				</main>
+			<footer>
+				<nav>
+					<ul>
+						<li><a href="index.html">Home</a></li>
+						<li><a href="about.html">About</a></li>
+						<li><a href="services.html">Services</a></li>
+						<li><a href="reviews.html">Reviews</a></li>
+						<li><a href="contact.html">Contact</a></li> 
+					</ul>
+				</nav>
+			</footer>
+				<script>
+					function validateForm() {
+						const form = document.forms["Reviews"];
+						let errorElements = document.querySelectorAll(".error-message");
+						errorElements.forEach(el => el.textContent = "");
+						let name = form["yourName"].value.trim();
+						let date = form["serviceDate"].value.trim();
+						let time = form["serviceTime"].value.trim();
+						let email = form["yourEmail"].value.trim();
+						let phone = form["yourPhone"].value.trim();
+						let vehicle = form["yourVehicle"].value.trim();
+						let mileage = form["mileage"].value.trim();
+						let techname = form["techName"].value.trim();
+						let rating = form["serviceRating"].value.trim();
+						let review = form["reviews"].value.trim();
+						if (name === "") {
+							document.getElementById("nameError").textContent = "Please enter your first name.";
+							return false;
+						}
+						if (date === "") {
+							document.getElementById("dateError").textContent = "Please select the date of your visit.";
+							return false;
+						}
+						if (time === "") {
+							document.getElementById("timeError").textContent = "Please select the time of your visit.";
+							return false;
+						}
+						if (email === "") {
+							document.getElementById("emailError").textContent = "Please enter your email address.";
+							return false;
+						}
+						if (phone === "") {
+							document.getElementById("phoneError").textContent = "Please enter your phone number.";
+							return false;
+						}
+						if (vehicle === "") {
+							document.getElementById("vehicleError").textContent = "Please enter your vehicle's make and model.";
+							return false;
+						}
+						if (mileage === "") {
+							document.getElementById("mileageError").textContent = "Please enter your mileage on arrival.";
+							return false;
+						}
+						if (techname === "") {
+							document.getElementById("techNameError").textContent = "Please enter your service technician's name.";
+							return false;
+						}
+						if (rating < 1 || rating > 10) {
+							document.getElementById("ratingError").textContent = "Please rate from 1 to 10.";
+							return false;
+						}
+						if (review === "") {
+							document.getElementById("reviewError").textContent = "Please write a review.";
+							return false;
+						}
+						let mandatoryFields = ["yourName", "serviceDate", "serviceTime", "yourEmail", "yourPhone", "yourVehicle", "mileage", "techName", "serviceRating"]
+						let hasValue = false;
+						for (let i = 0; i < mandatoryFields.length; i++) {
+								if (form[mandatoryFields[i]].value.trim() !== "") {
+									hasValue = true;
+									break;
+								}
+						}
+						if (!hasValue) {
+							alert ("Please fill out all fields.");
+							return false;
+						}
+						return true;																																																
+					}
+				</script>
+		</body>
+	</html>

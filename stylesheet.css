@@ -1,0 +1,198 @@
+@charset "UTF-8";
+	body {
+		background-color: #F5F5F5;
+		width: 100%;
+		}
+	p {
+		text-align: center;
+		}
+	header {
+		background-color: #8B0000;
+		color: #FFCC00;
+		text-align: center;
+		font-family: Georgia, serif;
+		padding: 1.25em;
+		}
+	.title {
+		text-align: center;
+		flex: 1;
+		font-size: 3em;
+		}
+	.header-top {
+		display: flex;
+		align-items: center;
+		justify-content: center;
+		gap: 1.25em;
+		flex-wrap: wrap;
+		}
+	.header-top h1 {
+		margin: 0;
+		}
+	.header-top img {
+		width: 6.25em;
+		height: 6.25em;
+		}
+	h3 {
+		text-align: left !important;
+		}
+	h2 {
+		margin-top: 0.625em;
+		}
+	footer {
+		background-color: #8B0000;
+		color: #FFCC00;
+		text-align: center;
+		}
+	nav  {
+		color: #FFCC00;
+		}
+	nav ul {
+		list-style-type: none;
+		display: flex;
+		justify-content: center;
+		padding: 0;
+		margin-top: 0.625em;
+		}
+	nav ul li {
+		margin-right: 1.25em;
+		}
+	nav ul li a {
+		background-color: #8B0000;
+		color: #FFCC00;
+		text-decoration: none;
+		display: block;
+		width: 100%;
+		padding: 0.625em;
+		text-align: center;
+		}
+	nav ul li a:hover {
+		background-color: #FFCC00;
+		color: #8B0000;
+		}
+	nav ul li:last-child {
+		margin-right: 0;
+		}
+	.misc {
+		background-color: #2D2D2D;
+		color: #FFCC00;
+		display: block;
+		text-decoration: none;
+		}
+	.reviews {
+		background-color: #2D2D2D;
+		color: #FFCC00;
+		display: flex;
+		justify-content: flex-end;
+		text-decoration: none;
+		}
+	tr {
+		background-color: #2D2D2D;
+		color: #FFCC00;
+		text-align: center;
+		}
+	h2 {
+		text-align: center;
+		}
+	dl {
+		background-color: #2D2D2D;
+		color: #FFCC00;
+		margin: 1.25em auto;
+		padding: 0;
+		max-width: 90%;
+		border-radius: 0.625em;
+		}
+	dt {
+		background-color: #2D2D2D;
+		color: #FFCC00;
+		padding: 0.9375em;
+		font-weight: bold;
+		border-top-left-radius: 0.625em;
+		border-top-right-radius: 0.625em;
+		}
+	dd {
+		background-color: #2D2D2D;
+		padding: 0.9375em;
+		margin: 0;
+		color: #FFCC00;
+		border-bottom-left-radius: 0.625em;
+		border-bottom-left-radius: 0.625em;
+	}
+	img[src="images/car.png"] {
+		display: block;
+		margin: auto;
+		}
+	img[src="images/book.png"] {
+		display: block;
+		margin: auto;
+		}
+	img[src="images/cash.png"] {
+		display: block;
+		margin: auto;
+		}
+	a:link, a:visited {
+		color: #FFCC00;
+		text-decoration: none;
+		}
+	#current {
+		background-color: #FFCC00;
+		color: #8B0000;
+		}
+	#current:hover {
+		background-color: #8B0000;
+		color: #FFCC00;
+		}
+	form {
+		background-color: #000000;
+		color:#FFCC00;
+		width: 90%;
+		max-width: 37.5em;
+		padding: 0.625em;
+		margin-left: 1em;
+		margin-right: auto;
+	}
+	label {
+		font-family: Georgia, serif;
+		font-size: 1em;
+		color:#FFCC00;
+	}
+	fieldset {
+		border: 0.125em solid #FFCC00;
+		border-radius: 0.5em;
+		padding: 1.25em;
+	}
+	input {
+		display: block;
+		margin-bottom: 0.125em;
+	}
+	textarea {
+		width: 100%;
+	}
+	.mock-review {
+		margin-top: 1.875em;
+		width: 90%;
+		background-color: #000000;
+		color: #FFCC00;
+		padding: 1.25em;
+		border: 0.125em solid #FFCC00;
+		border-radius: 0.5em;
+		font-family: Georgia, serif;
+		margin-left: 1em;
+		margin-right: auto;
+	}
+	.review-box {
+		background-color: #1E1E1E;
+		padding: 0.9375em;
+		border-radius: 0.375em;
+	}
+	.error-message {
+		color: #FF6B6B;
+		font-size: 0.9em;
+		font-style: italic;
+		margin-top: 0.25em;
+		display: block;
+		font-weight: bold;
+	}
+	.required {
+		color: #FF6B6B;
+		font-weight: bold;
+	}
